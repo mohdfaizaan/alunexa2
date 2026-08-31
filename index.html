@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Character Bee — Nurturing Faith, Character & Knowledge</title>
+  <meta name="description" content="Character Bee is an educational initiative creating engaging programs, books, and digital resources to help children, teenagers, and young adults understand Islamic teachings and bring them into daily life.">
+  <link rel="icon" type="image/svg+xml" href="/assets/hero_quran_class.png" />
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- Top Announcement & Contact Bar -->
+  <div class="top-bar">
+    <div class="container top-bar-container">
+      <div class="top-contact-info">
+        <div class="top-contact-item">
+          <i class="fa-solid fa-bee" style="color: var(--accent-gold);"></i>
+          <span>Character Bee Educational Initiative</span>
+        </div>
+        <div class="top-contact-item">
+          <i class="fa-solid fa-envelope"></i>
+          <a href="mailto:info@characterbee.org">info@characterbee.org</a>
+        </div>
+      </div>
+      <div class="top-promo-tag">
+        <i class="fa-solid fa-heart"></i>
+        <span>Nurturing Faith, Character & Responsibility in the Next Generation</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header class="main-header" id="mainHeader">
+    <div class="container header-container">
+      
+      <!-- Left Side (Desktop): Sign In & Join Now -->
+      <div class="header-left-ctas">
+        <button class="btn btn-outline-light open-trial-modal" id="leftSignInBtn">
+          Sign In
+        </button>
+        <button class="btn btn-primary open-trial-modal" id="leftJoinNowBtn">
+          <i class="fa-solid fa-user-plus"></i> Join Now
+        </button>
+      </div>
+
+      <!-- Center: Logo and Brand Name -->
+      <a href="#" class="brand-logo header-center-logo">
+        <div class="logo-icon">🐝</div>
+        <div class="logo-text">
+          <span class="logo-title">Character Bee</span>
+          <span class="logo-subtitle">Educational Initiative</span>
+        </div>
+      </a>
+
+      <!-- Right Side (Desktop) & Mobile Drawer Navigation -->
+      <nav class="nav-menu" id="navMenu">
+        <div class="nav-item">
+          <a href="#hero" class="nav-link active">Home</a>
+        </div>
+        <div class="nav-item">
+          <a href="#initiatives" class="nav-link">Project</a>
+        </div>
+        <div class="nav-item">
+          <a href="#who-we-are" class="nav-link">Who We Are</a>
+        </div>
+        <div class="nav-item">
+          <a href="#about" class="nav-link">About</a>
+        </div>
+        <div class="nav-item">
+          <a href="#courses" class="nav-link">Courses</a>
+        </div>
+        <div class="nav-item">
+          <a href="#faq" class="nav-link">Contact</a>
+        </div>
+
+        <!-- Mobile Drawer CTAs (Visible below navigation on small screens) -->
+        <div class="mobile-drawer-ctas">
+          <button class="btn btn-outline-light open-trial-modal" style="width: 100%;">
+            Sign In
+          </button>
+          <button class="btn btn-primary open-trial-modal" style="width: 100%;">
+            <i class="fa-solid fa-user-plus"></i> Join Now
+          </button>
+        </div>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle Button -->
+      <button class="mobile-toggle" id="mobileToggle" aria-label="Toggle navigation">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="hero">
+    <div class="hero-pattern"></div>
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <i class="fa-solid fa-sparkles"></i>
+          <span>Educational Initiative for Children, Teenagers & Youth</span>
+        </div>
+        
+        <h1 class="hero-title">
+          Nurturing Faith, <span>Character & Knowledge</span>
+        </h1>
+        
+        <p class="hero-description">
+          We create simple, engaging, and meaningful educational programmes, books, and digital resources to help children, teenagers, and young adults understand Islamic teachings and bring them into their daily lives.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#initiatives" class="btn btn-primary">
+            <i class="fa-solid fa-compass"></i> Explore Our 7 Initiatives
+          </a>
+          <a href="#who-we-are" class="btn btn-outline">
+            <i class="fa-solid fa-user-group"></i> About Character Bee
+          </a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <span class="stat-number">7</span>
+            <span class="stat-label">Core Initiatives</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">1,000+</span>
+            <span class="stat-label">Islamic Books (Ilmbee)</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-number">100%</span>
+            <span class="stat-label">Practical & Inspiring</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-media-wrapper">
+        <div class="hero-card">
+          <img src="/assets/hero_quran_class.png" alt="Character Bee Educational Programs for Children and Youth">
+          <div class="live-badge">
+            <span class="live-dot"></span>
+            <span>Inspiring Islamic Education</span>
+          </div>
+        </div>
+
+        <div class="hero-floating-card">
+          <div class="floating-avatar font-arabic">🐝</div>
+          <div class="floating-text">
+            <h4>Character Bee</h4>
+            <p>Simple • Attractive • Practical</p>
+            <div class="stars">
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+              <i class="fa-solid fa-star"></i>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Who We Are Section -->
+  <section class="why-us-section" id="who-we-are">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Who We Are</span>
+        <h2 class="section-title">Making Islamic Learning Simple & Inspiring</h2>
+        <p class="section-desc">
+          Character Bee is an educational initiative dedicated to nurturing faith, character, knowledge, and responsibility in the younger generation.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-seedling"></i>
+          </div>
+          <h3 class="feature-title">Nurturing Faith & Character</h3>
+          <p class="feature-desc">
+            Helping young minds build strong moral values, deep love for the Quran, and a solid foundation in Islamic ethics.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-book-open"></i>
+          </div>
+          <h3 class="feature-title">Engaging Books & Programs</h3>
+          <p class="feature-desc">
+            Beautifully crafted books, structured digital courses, and interactive syllabi designed for modern learning.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-shapes"></i>
+          </div>
+          <h3 class="feature-title">Age-Tailored Learning</h3>
+          <p class="feature-desc">
+            Customized programs specifically developed for children, teenagers, and young adults at every stage of growth.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-certificate"></i>
+          </div>
+          <h3 class="feature-title">Certified Learning Courses</h3>
+          <p class="feature-desc">
+            Structured courses with official certificates to encourage young learners to understand and connect with Quranic wisdom.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-lightbulb"></i>
+          </div>
+          <h3 class="feature-title">Practical & Meaningful</h3>
+          <p class="feature-desc">
+            Turning knowledge into daily action through positive promises, good habits, and active community responsibility.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <h3 class="feature-title">Accessible Knowledge</h3>
+          <p class="feature-desc">
+            Providing over 1,000+ digital books and interactive resources accessible to school students and families everywhere.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="why-us-section" id="about" style="background: var(--bg-main);">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">About Character Bee</span>
+        <h2 class="section-title">Our Vision & Core Objectives</h2>
+        <p class="section-desc">
+          Character Bee creates educational content that transforms good intentions into practical daily habits for youth.
+        </p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-heart"></i>
+          </div>
+          <h3 class="feature-title">Simple & Attractive</h3>
+          <p class="feature-desc">
+            Breaking down complex concepts into beautiful, easy-to-understand books and interactive visual modules.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-user-check"></i>
+          </div>
+          <h3 class="feature-title">Certified Courses</h3>
+          <p class="feature-desc">
+            Official certified pathways across Quranic understanding, Arabic language skills, and foundational Islamic culture.
+          </p>
+        </div>
+
+        <div class="feature-card">
+          <div class="feature-icon-wrapper">
+            <i class="fa-solid fa-people-roof"></i>
+          </div>
+          <h3 class="feature-title">Community & Family Focus</h3>
+          <p class="feature-desc">
+            Empowering parents, teachers, and schools with complete resources for holistic spiritual and moral development.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Initiatives Section (Courses Style Grid) -->
+  <section class="courses-section" id="initiatives">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Our 7 Key Initiatives</span>
+        <h2 class="section-title">Explore Our Educational Programs & Platforms</h2>
+        <p class="section-desc">
+          Structured learning programs, certified courses, and rich digital platforms tailored for children, teenagers, and young adults.
+        </p>
+      </div>
+
+      <div class="course-tabs" id="courseTabs">
+        <button class="tab-btn active" data-filter="all">All 7 Initiatives</button>
+        <button class="tab-btn" data-filter="children">For Children</button>
+        <button class="tab-btn" data-filter="teenagers">For Teenagers</button>
+        <button class="tab-btn" data-filter="youth">For Young Adults</button>
+        <button class="tab-btn" data-filter="library">Digital Library</button>
+        <button class="tab-btn" data-filter="character">Character Building</button>
+      </div>
+
+      <div class="courses-grid" id="coursesGrid">
+        
+        <!-- Initiative 1: Flowers of Quran -->
+        <div class="course-card" data-category="children">
+          <div class="course-badge-wrapper">
+            <i class="fa-solid fa-flower course-icon-bg"></i>
+            <span class="course-level-tag">Children (Kids)</span>
+          </div>
+          <div class="course-body">
+            <span class="course-category">Quranic Learning • Kids</span>
+            <h3 class="course-title">1. Flowers of Quran</h3>
+            <p class="course-text">
+              A dedicated website and beautifully designed book helping children understand selected short phrases from the Holy Quran.
+            </p>
+            <ul class="course-features-list">
+              <li><i class="fa-solid fa-check"></i> Structured & Engaging Kids Program</li>
+              <li><i class="fa-solid fa-check"></i> Beautifully Designed Illustrated Book</li>
+              <li><i class="fa-solid fa-check"></i> Certified Course to Connect with Quran</li>
+            </ul>
+            <div class="course-footer">
+              <div class="course-tutor-info">
+                <i class="fa-solid fa-award"></i> Certified Course
+              </div>
+              <button class="btn btn-emerald open-trial-modal" data-plan="Flowers of Quran">Explore Program</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Initiative 2: Pearls of Quran -->
+        <div class="course-card" data-category="teenagers">
+          <div class="course-badge-wrapper">
+            <i class="fa-solid fa-gem course-icon-bg"></i>
+            <span class="course-level-tag">Teenagers</span>
+          </div>
+          <div class="course-body">
+            <span class="course-category">Quranic Guidance • Teens</span>
+            <h3 class="course-title">2. Pearls of Quran</h3>
+            <p class="course-text">
+              A dedicated website and book designed for teenagers to understand selected phrases and verses from the Holy Quran in a simple way.
+            </p>
+            <ul class="course-features-list">
+              <li><i class="fa-solid fa-check"></i> Simple & Engaging Quranic Guidance</li>
+              <li><i class="fa-solid fa-check"></i> Dedicated Teenager Study Companion</li>
+              <li><i class="fa-solid fa-check"></i> Certified Learning Course</li>
+            </ul>
+            <div class="course-footer">
+              <div class="course-tutor-info">
+                <i class="fa-solid fa-award"></i> Certified Course
+              </div>
+              <button class="btn btn-emerald open-trial-modal" data-plan="Pearls of Quran">Explore Program</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Initiative 3: Aayaatul Quran -->
+        <div class="course-card" data-category="youth">
+          <div class="course-badge-wrapper">
+            <i class="fa-solid fa-book-open-reader course-icon-bg"></i>
+            <span class="course-level-tag">Young Adults</span>
+          </div>
+          <div class="course-body">
+            <span class="course-category">Deep Reflection • Youth</span>
+            <h3 class="course-title">3. Aayaatul Quran</h3>
+            <p class="course-text">
+              A dedicated website and book designed for young adults to explore Quranic verses, reflect on their messages, and apply guidance in life.
+            </p>
+            <ul class="course-features-list">
+              <li><i class="fa-solid fa-check"></i> Structured Youth Learning Journey</li>
+              <li><i class="fa-solid fa-check"></i> Practical Quranic Application</li>
+              <li><i class="fa-solid fa-check"></i> Certified Course for Youth</li>
+            </ul>
+            <div class="course-footer">
+              <div class="course-tutor-info">
+                <i class="fa-solid fa-award"></i> Certified Course
+              </div>
+              <button class="btn btn-emerald open-trial-modal" data-plan="Aayaatul Quran">Explore Program</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Initiative 4: Ilmbee -->
+        <div class="course-card" data-category="library children teenagers">
+          <div class="course-badge-wrapper">
+            <i class="fa-solid fa-book course-icon-bg"></i>
+            <span class="course-level-tag">1,000+ Books</span>
+          </div>
+          <div class="course-body">
+            <span class="course-category">Digital Platform • All Ages</span>
+            <h3 class="course-title">4. Ilmbee</h3>
+            <p class="course-text">
+              An online Islamic learning platform offering a collection of 1,000+ Islamic books for children and teenagers covering wide subjects.
+            </p>
+            <ul class="course-features-list">
+              <li><i class="fa-solid fa-check"></i> Quran, Hadith, Seerah & Islamic History</li>
+              <li><i class="fa-solid fa-check"></i> Values, Manners & Arabic Learning</li>
+              <li><i class="fa-solid fa-check"></i> Accessible & Enjoyable Reading</li>
+            </ul>
+            <div class="course-footer">
+              <div class="course-tutor-info">
+                <i class="fa-solid fa-laptop-code"></i> Digital Platform
+              </div>
+              <button class="btn btn-emerald open-trial-modal" data-plan="Ilmbee Library">Explore Platform</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Initiative 5: Welcome to Arabic -->
+        <div class="course-card" data-category="children teenagers">
+          <div class="course-badge-wrapper">
+            <i class="fa-solid fa-language course-icon-bg"></i>
+            <span class="course-level-tag">School Syllabus</span>
+          </div>
+          <div class="course-body">
+            <span class="course-category">Language Learning</span>
+            <h3 class="course-title">5. Welcome to Arabic</h3>
+            <p class="course-text">
+              An easy and attractive Arabic learning syllabus designed for school students to introduce Arabic through simple and engaging lessons.
+            </p>
+            <ul class="course-features-list">
+              <li><i class="fa-solid fa-check"></i> Simple & Attractive School Syllabus</li>
+              <li><i class="fa-solid fa-check"></i> Engaging Interactive Methods</li>
+              <li><i class="fa-solid fa-check"></i> Strong Foundational Language Skills</li>
+            </ul>
+            <div class="course-footer">
+              <div class="course-tutor-info">
+                <i class="fa-solid fa-graduation-cap"></i> School Syllabus
+              </div>
+              <button class="btn btn-emerald open-trial-modal" data-plan="Welcome to Arabic">Explore Syllabus</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Initiative 6: I Will, In Sha Allah -->
+        <div class="course-card" data-category="character children teenagers">
+          <div class="course-badge-wrapper">
+            <i class="fa-solid fa-hands-holding-heart course-icon-bg"></i>
+            <span class="course-level-tag">Action & Character</span>
+          </div>
+          <div class="course-body">
+            <span class="course-category">Moral Commitments</span>
+            <h3 class="course-title">6. I Will, In Sha Allah</h3>
+            <p class="course-text">
+              An initiative built around positive promises to oneself, encouraging children & young people to improve faith, character, manners, and responsibility.
+            </p>
+            <ul class="course-features-list">
+              <li><i class="fa-solid fa-check"></i> Meaningful Personal Commitments</li>
+              <li><i class="fa-solid fa-check"></i> Turns Good Intentions into Daily Action</li>
+              <li><i class="fa-solid fa-check"></i> Nurtures Responsible Community Members</li>
+            </ul>
+            <div class="course-footer">
+              <div class="course-tutor-info">
+                <i class="fa-solid fa-heart"></i> Daily Action
+              </div>
+              <button class="btn btn-emerald open-trial-modal" data-plan="I Will, In Sha Allah">Explore Initiative</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Initiative 7: Alfiya Academy -->
+        <div class="course-card" data-category="academy youth">
+          <div class="course-badge-wrapper">
+            <i class="fa-solid fa-building-columns course-icon-bg"></i>
+            <span class="course-level-tag">1,000 Sentences</span>
+          </div>
+          <div class="course-body">
+            <span class="course-category">Islamic Culture & Basics</span>
+            <h3 class="course-title">7. Alfiya Academy</h3>
+            <p class="course-text">
+              An educational programme based on 1,000 carefully selected sentences covering the basics of Islamic culture, values, manners, and heritage.
+            </p>
+            <ul class="course-features-list">
+              <li><i class="fa-solid fa-check"></i> 1,000 Key Sentences on Islamic Culture</li>
+              <li><i class="fa-solid fa-check"></i> Designed for Young Adults</li>
+              <li><i class="fa-solid fa-check"></i> Practical & Simple Learning Journey</li>
+            </ul>
+            <div class="course-footer">
+              <div class="course-tutor-info">
+                <i class="fa-solid fa-graduation-cap"></i> Educational Program
+              </div>
+              <button class="btn btn-emerald open-trial-modal" data-plan="Alfiya Academy">Explore Program</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Courses Section Anchor Alias -->
+  <div id="courses"></div>
+
+  <!-- Learning Journey Stage Overview -->
+  <section class="pricing-section" id="journey">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Structured Pathway</span>
+        <h2 class="section-title">The Character Bee Learning Pathway</h2>
+        <p class="section-desc">
+          A continuous, age-appropriate educational journey supporting learners at every stage of growth.
+        </p>
+      </div>
+
+      <div class="pricing-grid">
+        <!-- Stage 1 -->
+        <div class="price-card">
+          <div class="price-header">
+            <h3 class="price-plan-name">Childhood Stage</h3>
+            <span class="price-plan-sub">For Young Children</span>
+          </div>
+          <div class="price-display">
+            <span class="price-amount" style="font-size: 2.2rem;">Flowers of Quran</span>
+          </div>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> Short Quranic Phrases & Illustrated Books</li>
+            <li><i class="fa-solid fa-check"></i> Welcome to Arabic Foundation</li>
+            <li><i class="fa-solid fa-check"></i> I Will, In Sha Allah Habit Building</li>
+            <li><i class="fa-solid fa-check"></i> Certified Learning Recognition</li>
+          </ul>
+          <button class="btn btn-outline open-trial-modal" data-plan="Childhood Stage">Explore Stage</button>
+        </div>
+
+        <!-- Stage 2 (Popular) -->
+        <div class="price-card popular">
+          <span class="popular-badge">Teenage Focus</span>
+          <div class="price-header">
+            <h3 class="price-plan-name">Teenage Stage</h3>
+            <span class="price-plan-sub">For Teenagers</span>
+          </div>
+          <div class="price-display">
+            <span class="price-amount" style="font-size: 2.2rem;">Pearls of Quran</span>
+          </div>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> Selected Quranic Guidance & Verses</li>
+            <li><i class="fa-solid fa-check"></i> Ilmbee 1,000+ Books Digital Access</li>
+            <li><i class="fa-solid fa-check"></i> Character & Moral Development</li>
+            <li><i class="fa-solid fa-check"></i> Certified Course Progress</li>
+          </ul>
+          <button class="btn btn-primary open-trial-modal" data-plan="Teenage Stage">Explore Stage</button>
+        </div>
+
+        <!-- Stage 3 -->
+        <div class="price-card">
+          <div class="price-header">
+            <h3 class="price-plan-name">Youth & Young Adults</h3>
+            <span class="price-plan-sub">For Young Adults</span>
+          </div>
+          <div class="price-display">
+            <span class="price-amount" style="font-size: 2.2rem;">Aayaatul Quran</span>
+          </div>
+          <ul class="price-features">
+            <li><i class="fa-solid fa-check"></i> Aayaatul Quran Deep Reflection</li>
+            <li><i class="fa-solid fa-check"></i> Alfiya Academy (1,000 Culture Sentences)</li>
+            <li><i class="fa-solid fa-check"></i> Practical Life & Responsibility Guidance</li>
+            <li><i class="fa-solid fa-check"></i> Certified Youth Academy Diplomas</li>
+          </ul>
+          <button class="btn btn-outline open-trial-modal" data-plan="Youth Stage">Explore Stage</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificate & Value Banner -->
+  <section class="certificate-showcase" id="certificate">
+    <div class="container showcase-grid">
+      <div class="showcase-content">
+        <h2>Certified Courses Encouraging Real Connection & Growth</h2>
+        <p>
+          Character Bee programmes offer recognized learning certifications across Flowers of Quran, Pearls of Quran, and Aayaatul Quran to inspire and reward young learners.
+        </p>
+
+        <div class="showcase-benefits">
+          <div class="benefit-item">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Structured Certified Courses</span>
+          </div>
+          <div class="benefit-item">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Simple, Attractive & Practical</span>
+          </div>
+          <div class="benefit-item">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Books & Digital Resources</span>
+          </div>
+          <div class="benefit-item">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Encourages Positive Promises</span>
+          </div>
+        </div>
+
+        <button class="btn btn-primary open-trial-modal">
+          <i class="fa-solid fa-sparkles"></i> Connect With Character Bee
+        </button>
+      </div>
+
+      <div class="certificate-image-wrapper">
+        <img src="/assets/certificate.png" alt="Character Bee Certified Learning Program Certificate">
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ Section (Contact Anchor) -->
+  <section class="faq-section" id="faq">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-subtitle">Common Questions & Contact</span>
+        <h2 class="section-title">Frequently Asked Questions</h2>
+      </div>
+
+      <div class="faq-accordion">
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is Character Bee?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Character Bee is an educational initiative dedicated to nurturing faith, character, knowledge, and responsibility in the younger generation through engaging books, digital resources, and certified learning programmes.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>Who are the programmes designed for?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Our initiatives cater to three main age groups: Children (Flowers of Quran, Welcome to Arabic), Teenagers (Pearls of Quran, Ilmbee), and Young Adults (Aayaatul Quran, Alfiya Academy).
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is Ilmbee?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            Ilmbee is our online Islamic learning platform offering over 1,000+ Islamic books for children and teenagers covering Quran, Hadith, Seerah, history, values, and Arabic learning.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <button class="faq-question">
+            <span>What is the 'I Will, In Sha Allah' initiative?</span>
+            <i class="fa-solid fa-chevron-down"></i>
+          </button>
+          <div class="faq-answer">
+            It is a character-building initiative focused on positive promises to oneself. It encourages young people to make meaningful commitments to improve faith, manners, and daily responsibility.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="brand-logo" style="margin-bottom: 1rem;">
+            <div class="logo-icon">🐝</div>
+            <div class="logo-text">
+              <span class="logo-title" style="color: #FFFFFF;">Character Bee</span>
+              <span class="logo-subtitle">Educational Initiative</span>
+            </div>
+          </div>
+          <p>
+            An educational initiative dedicated to nurturing faith, character, knowledge, and responsibility in children, teenagers, and young adults.
+          </p>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Our Initiatives</h4>
+          <ul class="footer-links">
+            <li><a href="#initiatives">Flowers of Quran</a></li>
+            <li><a href="#initiatives">Pearls of Quran</a></li>
+            <li><a href="#initiatives">Aayaatul Quran</a></li>
+            <li><a href="#initiatives">Ilmbee Platform</a></li>
+            <li><a href="#initiatives">Welcome to Arabic</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">More Programs</h4>
+          <ul class="footer-links">
+            <li><a href="#initiatives">I Will, In Sha Allah</a></li>
+            <li><a href="#initiatives">Alfiya Academy</a></li>
+            <li><a href="#who-we-are">Who We Are</a></li>
+            <li><a href="#journey">Learning Pathway</a></li>
+            <li><a href="#faq">FAQs & Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Get in Touch</h4>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span>info@characterbee.org</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-heart"></i>
+            <span>Nurturing the Next Generation</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>© Copyright Character Bee Educational Initiative. All rights reserved 2026</p>
+        <div class="social-links">
+          <a href="#" class="social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="social-icon"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal 1: Initiative Registration / Inquiry Modal -->
+  <div class="modal-overlay" id="trialModal">
+    <div class="modal-container">
+      <div class="modal-header">
+        <h3 class="modal-title">Join Character Bee Initiatives</h3>
+        <button class="modal-close" id="closeTrialModal">&times;</button>
+      </div>
+      <div class="modal-body">
+        
+        <div class="form-steps-bar">
+          <div class="step-indicator active" id="stepInd1">1</div>
+          <div class="step-indicator" id="stepInd2">2</div>
+          <div class="step-indicator" id="stepInd3">3</div>
+        </div>
+
+        <form id="enrollmentForm">
+          <!-- Step 1: Contact Details -->
+          <div class="form-step-content" id="step1">
+            <h4 style="margin-bottom: 1rem; color: var(--primary-dark);">Step 1: Contact Details</h4>
+            <div class="form-group">
+              <label class="form-label">Full Name / Parent Name *</label>
+              <input type="text" class="form-input" id="studentName" placeholder="Enter your name" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Email Address *</label>
+              <input type="email" class="form-input" id="studentEmail" placeholder="name@example.com" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label">WhatsApp / Phone Number *</label>
+              <input type="tel" class="form-input" id="studentPhone" placeholder="+1 (555) 000-0000" required>
+            </div>
+            <button type="button" class="btn btn-emerald" style="width: 100%; margin-top: 1rem;" id="nextToStep2">
+              Next Step: Select Initiative <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </div>
+
+          <!-- Step 2: Select Initiative -->
+          <div class="form-step-content" id="step2" style="display: none;">
+            <h4 style="margin-bottom: 1rem; color: var(--primary-dark);">Step 2: Select Initiative</h4>
+            <div class="form-group">
+              <label class="form-label">Choose Program / Platform</label>
+              <select class="form-select" id="selectedCourse">
+                <option value="Flowers of Quran (Kids)">1. Flowers of Quran (Kids)</option>
+                <option value="Pearls of Quran (Teens)">2. Pearls of Quran (Teens)</option>
+                <option value="Aayaatul Quran (Youth)">3. Aayaatul Quran (Youth)</option>
+                <option value="Ilmbee (1,000+ Books)">4. Ilmbee Digital Library</option>
+                <option value="Welcome to Arabic">5. Welcome to Arabic Syllabus</option>
+                <option value="I Will, In Sha Allah">6. I Will, In Sha Allah</option>
+                <option value="Alfiya Academy">7. Alfiya Academy</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="form-label">Target Learner Age Group</label>
+              <select class="form-select" id="ageGroup">
+                <option value="Children (4-12 years)">Children (4-12 years)</option>
+                <option value="Teenagers (13-17 years)">Teenagers (13-17 years)</option>
+                <option value="Young Adults (18+ years)">Young Adults (18+ years)</option>
+                <option value="School / Educational Institution">School / Educational Institution</option>
+              </select>
+            </div>
+            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+              <button type="button" class="btn btn-outline" id="backToStep1" style="width: 40%;">Back</button>
+              <button type="button" class="btn btn-emerald" id="nextToStep3" style="width: 60%;">Next Step <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+
+          <!-- Step 3: Message & Confirmation -->
+          <div class="form-step-content" id="step3" style="display: none;">
+            <h4 style="margin-bottom: 1rem; color: var(--primary-dark);">Step 3: Message & Submission</h4>
+            <div class="form-group">
+              <label class="form-label">Comments / Request Details</label>
+              <textarea class="form-textarea" id="studentNotes" rows="3" placeholder="Tell us how we can assist you with books, courses, or digital resources..."></textarea>
+            </div>
+            <div style="display: flex; gap: 1rem; margin-top: 1rem;">
+              <button type="button" class="btn btn-outline" id="backToStep2" style="width: 40%;">Back</button>
+              <button type="submit" class="btn btn-primary" style="width: 60%;"><i class="fa-solid fa-paper-plane"></i> Submit Request</button>
+            </div>
+          </div>
+        </form>
+
+        <!-- Success Message -->
+        <div id="trialSuccessMessage" style="display: none; text-align: center; padding: 2rem 1rem;">
+          <div style="width: 70px; height: 70px; background: var(--bg-emerald-tint); color: var(--primary-emerald); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 2.5rem; margin: 0 auto 1.5rem;">
+            <i class="fa-solid fa-circle-check"></i>
+          </div>
+          <h3 style="font-family: 'Outfit', sans-serif; font-size: 1.6rem; color: var(--primary-dark); margin-bottom: 0.5rem;">Thank You!</h3>
+          <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 1.5rem;">
+            Jazakallah Khair! The Character Bee team will get in touch with you shortly to share program details and access.
+          </p>
+          <button class="btn btn-primary" id="closeSuccessBtn">Done</button>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Action Button -->
+  <a href="https://wa.me/447878965590?text=Assalamu%20Alaikum,%20I%20would%20like%20to%20know%20more%20about%20Character%20Bee%20initiatives" target="_blank" class="whatsapp-float" title="Chat with us on WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
